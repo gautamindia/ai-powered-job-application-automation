@@ -1,4 +1,4 @@
-# Gmail Cloud & DevOps Job Application Draft Automation
+# Gmail Job Application Draft Automation
 
 A Google Apps Script project that helps prepare Gmail job-application drafts for entry-level Cloud and DevOps roles. It checks Gmail drafts on a schedule, matches configured role keywords, updates the draft content, and attaches a resume stored in Google Drive.
 
